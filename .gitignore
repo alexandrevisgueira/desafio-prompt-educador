@@ -1,0 +1,21 @@
+﻿# Ambientes Virtuais e Dependências
+venv/
+env/
+.env
+node_modules/
+__pycache__/
+
+# Chaves e Credenciais
+*.pem
+*.json
+credentials.json
+client_secret.json
+*.key
+
+# Bancos de Dados Locais
+*.db
+*.sqlite3
+
+# Logs e SO
+*.log
+.DS_Store
